@@ -1,2 +1,2 @@
 # Big5Profession
-Ejercicio de Test de Personalidad Famosos
+App de Streamlit para Test de Personalidad Famosos
